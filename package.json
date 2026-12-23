@@ -1,0 +1,14 @@
+{
+  "name": "plugin-age",
+  "version": "1.0.0",
+  "description": "Finds closed, abandoned and outdated WordPress plugins from the command line or in CI.",
+  "type": "module",
+  "bin": { "plugin-age": "bin/plugin-age.mjs" },
+  "files": ["bin"],
+  "scripts": { "test": "node --test test/test.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["wordpress", "plugins", "security", "ci", "cli"],
+  "homepage": "https://pluginage.pages.dev",
+  "repository": "github:sparrowplugins/plugin-age",
+  "license": "MIT"
+}
