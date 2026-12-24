@@ -8,7 +8,7 @@
   "scripts": { "test": "node --test test/test.mjs" },
   "engines": { "node": ">=18" },
   "keywords": ["wordpress", "plugins", "security", "ci", "cli"],
-  "homepage": "https://pluginage.pages.dev",
+  "homepage": "https://pluginage.sparrowplugins.com",
   "repository": "github:sparrowplugins/plugin-age",
   "license": "MIT"
 }

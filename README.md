@@ -53,6 +53,6 @@ The job turns red when a plugin is closed or abandoned. Exit code 1 means that, 
 
 ## Rather not install anything?
 
-Paste your list at [pluginage.pages.dev](https://pluginage.pages.dev/). Same rules, plus a daily list of popular plugins that nobody looks after.
+Paste your list at [pluginage.sparrowplugins.com](https://pluginage.sparrowplugins.com/). Same rules, plus a daily list of popular plugins that nobody looks after.
 
 MIT licence. Not affiliated with WordPress.org.
